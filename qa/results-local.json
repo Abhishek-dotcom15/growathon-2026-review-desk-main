@@ -1,0 +1,366 @@
+{
+  "measuredAt": "2026-12-24T07:53:22.296Z",
+  "target": "local",
+  "engines": {
+    "chromium": "149.0.7827.55",
+    "firefox": "151.0",
+    "webkit": "26.5"
+  },
+  "models": {
+    "chromium": "shop-review-knn-en-es-2",
+    "firefox": "shop-review-knn-en-es-2",
+    "webkit": "shop-review-knn-en-es-2"
+  },
+  "checks": [
+    {
+      "engine": "chromium",
+      "name": "Empty history and one-click sample exploration",
+      "status": "pass",
+      "ms": 1299
+    },
+    {
+      "engine": "chromium",
+      "name": "Keyboard intake, accessible controls and sample diagnostics",
+      "status": "pass",
+      "ms": 1231
+    },
+    {
+      "engine": "chromium",
+      "name": "Improvement report, exact citations, strengths, ranking and count reconciliation",
+      "status": "pass",
+      "ms": 2036
+    },
+    {
+      "engine": "chromium",
+      "name": "Keyboard drill-down reconciles Delivery to three cited complaints and restores its priority",
+      "status": "pass",
+      "ms": 1685
+    },
+    {
+      "engine": "chromium",
+      "name": "Narrow-screen source navigation preserves individual citations and single-review priorities",
+      "status": "pass",
+      "ms": 1349
+    },
+    {
+      "engine": "chromium",
+      "name": "Audited correction, prior revision export, stale edit and period comparison",
+      "status": "pass",
+      "ms": 2297
+    },
+    {
+      "engine": "chromium",
+      "name": "Drag and drop, praise-only results and unavailable dates",
+      "status": "pass",
+      "ms": 1278
+    },
+    {
+      "engine": "chromium",
+      "name": "Malformed, over-limit and header-only CSV with recoverable empty report",
+      "status": "pass",
+      "ms": 1670
+    },
+    {
+      "engine": "chromium",
+      "name": "Custom upload with repeated IDs, conflicts, redaction and English/Spanish evidence",
+      "status": "pass",
+      "ms": 1449
+    },
+    {
+      "engine": "chromium",
+      "name": "History, refresh, cancel deletion, confirm deletion and post-deletion navigation",
+      "status": "pass",
+      "ms": 1436
+    },
+    {
+      "engine": "chromium",
+      "name": "Cloud authorization, changing files, failed setup, paused run and resume",
+      "status": "pass",
+      "ms": 3090
+    },
+    {
+      "engine": "chromium",
+      "name": "Late preview response cannot replace a newer upload",
+      "status": "pass",
+      "ms": 143
+    },
+    {
+      "engine": "chromium",
+      "name": "Phone, tablet and desktop layout plus portrait workflow",
+      "status": "pass",
+      "ms": 1459
+    },
+    {
+      "engine": "chromium",
+      "name": "WCAG A/AA automated audit: intake",
+      "status": "pass",
+      "ms": 629
+    },
+    {
+      "engine": "chromium",
+      "name": "WCAG A/AA automated audit: preview",
+      "status": "pass",
+      "ms": 491
+    },
+    {
+      "engine": "chromium",
+      "name": "WCAG A/AA automated audit: overview",
+      "status": "pass",
+      "ms": 1480
+    },
+    {
+      "engine": "chromium",
+      "name": "WCAG A/AA automated audit: evidence",
+      "status": "pass",
+      "ms": 1430
+    },
+    {
+      "engine": "chromium",
+      "name": "WCAG A/AA automated audit: priority evidence",
+      "status": "pass",
+      "ms": 1336
+    },
+    {
+      "engine": "chromium",
+      "name": "WCAG A/AA automated audit: periods",
+      "status": "pass",
+      "ms": 1354
+    },
+    {
+      "engine": "chromium",
+      "name": "WCAG A/AA automated audit: revisions",
+      "status": "pass",
+      "ms": 1191
+    },
+    {
+      "engine": "chromium",
+      "name": "WCAG A/AA automated audit: history",
+      "status": "pass",
+      "ms": 285
+    },
+    {
+      "engine": "chromium",
+      "name": "No uncaught browser exceptions or unexpected console errors",
+      "status": "pass",
+      "ms": 1
+    },
+    {
+      "engine": "firefox",
+      "name": "Empty history and one-click sample exploration",
+      "status": "pass",
+      "ms": 3585
+    },
+    {
+      "engine": "firefox",
+      "name": "Keyboard intake, accessible controls and sample diagnostics",
+      "status": "pass",
+      "ms": 1866
+    },
+    {
+      "engine": "firefox",
+      "name": "Improvement report, exact citations, strengths, ranking and count reconciliation",
+      "status": "pass",
+      "ms": 2131
+    },
+    {
+      "engine": "firefox",
+      "name": "Keyboard drill-down reconciles Delivery to three cited complaints and restores its priority",
+      "status": "pass",
+      "ms": 2629
+    },
+    {
+      "engine": "firefox",
+      "name": "Narrow-screen source navigation preserves individual citations and single-review priorities",
+      "status": "pass",
+      "ms": 3128
+    },
+    {
+      "engine": "firefox",
+      "name": "Audited correction, prior revision export, stale edit and period comparison",
+      "status": "pass",
+      "ms": 4841
+    },
+    {
+      "engine": "firefox",
+      "name": "Drag and drop, praise-only results and unavailable dates",
+      "status": "pass",
+      "ms": 1806
+    },
+    {
+      "engine": "firefox",
+      "name": "Malformed, over-limit and header-only CSV with recoverable empty report",
+      "status": "pass",
+      "ms": 2514
+    },
+    {
+      "engine": "firefox",
+      "name": "Custom upload with repeated IDs, conflicts, redaction and English/Spanish evidence",
+      "status": "pass",
+      "ms": 2053
+    },
+    {
+      "engine": "firefox",
+      "name": "History, refresh, cancel deletion, confirm deletion and post-deletion navigation",
+      "status": "pass",
+      "ms": 3281
+    },
+    {
+      "engine": "firefox",
+      "name": "Cloud authorization, changing files, failed setup, paused run and resume",
+      "status": "pass",
+      "ms": 5047
+    },
+    {
+      "engine": "firefox",
+      "name": "Late preview response cannot replace a newer upload",
+      "status": "pass",
+      "ms": 573
+    },
+    {
+      "engine": "firefox",
+      "name": "Phone, tablet and desktop layout plus portrait workflow",
+      "status": "pass",
+      "ms": 2946
+    },
+    {
+      "engine": "firefox",
+      "name": "No uncaught browser exceptions or unexpected console errors",
+      "status": "pass",
+      "ms": 0
+    },
+    {
+      "engine": "webkit",
+      "name": "Empty history and one-click sample exploration",
+      "status": "pass",
+      "ms": 1451
+    },
+    {
+      "engine": "webkit",
+      "name": "Keyboard intake, accessible controls and sample diagnostics",
+      "status": "pass",
+      "ms": 1338
+    },
+    {
+      "engine": "webkit",
+      "name": "Improvement report, exact citations, strengths, ranking and count reconciliation",
+      "status": "pass",
+      "ms": 2513
+    },
+    {
+      "engine": "webkit",
+      "name": "Keyboard drill-down reconciles Delivery to three cited complaints and restores its priority",
+      "status": "pass",
+      "ms": 2811
+    },
+    {
+      "engine": "webkit",
+      "name": "Narrow-screen source navigation preserves individual citations and single-review priorities",
+      "status": "pass",
+      "ms": 2812
+    },
+    {
+      "engine": "webkit",
+      "name": "Audited correction, prior revision export, stale edit and period comparison",
+      "status": "pass",
+      "ms": 7317
+    },
+    {
+      "engine": "webkit",
+      "name": "Drag and drop, praise-only results and unavailable dates",
+      "status": "pass",
+      "ms": 2263
+    },
+    {
+      "engine": "webkit",
+      "name": "Malformed, over-limit and header-only CSV with recoverable empty report",
+      "status": "pass",
+      "ms": 1721
+    },
+    {
+      "engine": "webkit",
+      "name": "Custom upload with repeated IDs, conflicts, redaction and English/Spanish evidence",
+      "status": "pass",
+      "ms": 1557
+    },
+    {
+      "engine": "webkit",
+      "name": "History, refresh, cancel deletion, confirm deletion and post-deletion navigation",
+      "status": "pass",
+      "ms": 1853
+    },
+    {
+      "engine": "webkit",
+      "name": "Cloud authorization, changing files, failed setup, paused run and resume",
+      "status": "pass",
+      "ms": 3318
+    },
+    {
+      "engine": "webkit",
+      "name": "Late preview response cannot replace a newer upload",
+      "status": "pass",
+      "ms": 229
+    },
+    {
+      "engine": "webkit",
+      "name": "Phone, tablet and desktop layout plus portrait workflow",
+      "status": "pass",
+      "ms": 2046
+    },
+    {
+      "engine": "webkit",
+      "name": "No uncaught browser exceptions or unexpected console errors",
+      "status": "pass",
+      "ms": 0
+    }
+  ],
+  "accessibility": [
+    {
+      "engine": "chromium",
+      "screen": "intake",
+      "rulesPassed": 23,
+      "violations": []
+    },
+    {
+      "engine": "chromium",
+      "screen": "preview",
+      "rulesPassed": 26,
+      "violations": []
+    },
+    {
+      "engine": "chromium",
+      "screen": "overview",
+      "rulesPassed": 26,
+      "violations": []
+    },
+    {
+      "engine": "chromium",
+      "screen": "evidence",
+      "rulesPassed": 24,
+      "violations": []
+    },
+    {
+      "engine": "chromium",
+      "screen": "priority evidence",
+      "rulesPassed": 24,
+      "violations": []
+    },
+    {
+      "engine": "chromium",
+      "screen": "periods",
+      "rulesPassed": 23,
+      "violations": []
+    },
+    {
+      "engine": "chromium",
+      "screen": "revisions",
+      "rulesPassed": 21,
+      "violations": []
+    },
+    {
+      "engine": "chromium",
+      "screen": "history",
+      "rulesPassed": 21,
+      "violations": []
+    }
+  ]
+}

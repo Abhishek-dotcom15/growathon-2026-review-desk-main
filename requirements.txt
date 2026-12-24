@@ -1,0 +1,4 @@
+-c constraints.txt
+fastapi==0.117.1
+pydantic==2.11.9
+uvicorn==0.37.0

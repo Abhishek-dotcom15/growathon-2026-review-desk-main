@@ -1,0 +1,185 @@
+language	category	polarity	example
+en	delivery	positive	The courier was punctual
+en	delivery	positive	Shipping was incredibly fast
+en	delivery	positive	The parcel arrived a day early
+en	delivery	positive	My plate reached me right on time
+en	delivery	positive	Tracking updates were accurate
+en	delivery	negative	My shipment is still missing
+en	delivery	negative	The courier delivered to the wrong address
+en	delivery	negative	The parcel was delayed for a week
+en	delivery	negative	Tracking never updated
+en	delivery	negative	The order came late
+en	packaging	positive	Everything was wrapped securely
+en	packaging	positive	The padded mailer protected the glass
+en	packaging	positive	I loved the protective packing
+en	packaging	positive	The box looked beautiful
+en	packaging	negative	The wrapping had several tears
+en	packaging	negative	The carton was dented
+en	packaging	negative	The outer box was smashed
+en	packaging	negative	The envelope arrived unsealed
+en	product	positive	The kettle feels solid and well made
+en	product	positive	The bowl looks gorgeous
+en	product	positive	The quality of the fabric is excellent
+en	product	positive	My lamp works perfectly
+en	product	positive	The shirt fits just right
+en	product	negative	The handle cracked on first use
+en	product	negative	The material is flimsy
+en	product	negative	The vase was chipped
+en	product	negative	The item looks nothing like the listing
+en	product	negative	The lid leaks
+en	checkout	positive	Placing my order was simple
+en	checkout	positive	The cart worked smoothly
+en	checkout	positive	The payment screen was quick
+en	checkout	positive	Checking out was painless
+en	checkout	negative	The basket emptied itself
+en	checkout	negative	My cart froze at the last step
+en	checkout	negative	The pay button would not work
+en	checkout	negative	I was unable to finish placing the order
+en	price_billing	positive	The price was fair
+en	price_billing	positive	The invoice matched the advertised total
+en	price_billing	positive	There were no surprise charges
+en	price_billing	positive	A bargain for the price
+en	price_billing	negative	They charged my card twice
+en	price_billing	negative	The fee was hidden
+en	price_billing	negative	I was overcharged
+en	price_billing	negative	The item is too expensive
+en	returns_refunds	positive	Exchanging the bowl was easy
+en	returns_refunds	positive	My refund came quickly
+en	returns_refunds	positive	The returns process was straightforward
+en	returns_refunds	negative	I am still waiting for my money back
+en	returns_refunds	negative	My promised refund is overdue
+en	returns_refunds	negative	The return label never arrived
+en	returns_refunds	negative	They refused my exchange
+en	support	positive	The agent answered promptly
+en	support	positive	Customer service was friendly and helpful
+en	support	positive	Someone resolved my issue right away
+en	support	positive	The team explained everything clearly
+en	support	negative	Nobody replied to my message
+en	support	negative	The representative was rude
+en	support	negative	Support ignored my question
+en	support	negative	They kept me waiting on hold
+en	other	positive	Wonderful experience overall
+en	other	positive	I highly recommend this shop
+en	other	negative	Terrible experience overall
+en	other	negative	I was disappointed with the whole experience
+en	other	neutral	I bought two plates
+en	other	neutral	I picked the green version
+en	other	neutral	Which sizes do you stock
+en	other	neutral	I placed the order on Thursday
+en	other	neutral	I received the confirmation today
+en	other	neutral	The mug is ceramic
+es	delivery	positive	El envío llegó a tiempo
+es	delivery	positive	La entrega fue rápida
+es	delivery	positive	El mensajero fue puntual
+es	delivery	positive	El seguimiento funcionó perfectamente
+es	delivery	negative	El paquete llegó tarde
+es	delivery	negative	La entrega se retrasó una semana
+es	delivery	negative	Dejaron el envío en otra dirección
+es	delivery	negative	El paquete nunca llegó
+es	packaging	positive	El embalaje protegió bien el cristal
+es	packaging	positive	La caja estaba bien cerrada
+es	packaging	positive	El envoltorio era precioso
+es	packaging	negative	La caja llegó aplastada
+es	packaging	negative	El sello estaba abierto
+es	packaging	negative	El embalaje venía roto
+es	product	positive	La taza es bonita y resistente
+es	product	positive	El tejido es de buena calidad
+es	product	positive	La lámpara funciona perfectamente
+es	product	negative	La jarra pierde agua
+es	product	negative	El asa se rompió enseguida
+es	product	negative	La silla era frágil
+es	product	negative	La descripción no coincide con el artículo
+es	checkout	positive	Completar la compra fue fácil
+es	checkout	positive	La página de pago fue rápida
+es	checkout	positive	El carrito funcionó bien
+es	checkout	negative	El carrito se quedó bloqueado
+es	checkout	negative	No pude completar el pedido
+es	checkout	negative	El botón de pago falló
+es	price_billing	positive	El precio era razonable
+es	price_billing	positive	La factura fue correcta
+es	price_billing	positive	La oferta fue muy buena
+es	price_billing	negative	Me cobraron dos veces
+es	price_billing	negative	Había un cargo inesperado
+es	price_billing	negative	El precio era demasiado alto
+es	returns_refunds	positive	El reembolso llegó enseguida
+es	returns_refunds	positive	La devolución fue sencilla
+es	returns_refunds	positive	Pude cambiar el artículo sin problemas
+es	returns_refunds	negative	Aún espero el reembolso
+es	returns_refunds	negative	Se negaron a aceptar la devolución
+es	returns_refunds	negative	Nunca recibí mi dinero de vuelta
+es	support	positive	La atención al cliente fue excelente
+es	support	positive	El agente respondió enseguida
+es	support	positive	El equipo fue amable
+es	support	negative	Nadie respondió a mi mensaje
+es	support	negative	El representante fue grosero
+es	support	negative	Ignoraron mi consulta
+es	other	positive	Una experiencia estupenda
+es	other	positive	Recomiendo esta tienda
+es	other	negative	La experiencia fue horrible
+es	other	negative	Estoy decepcionada
+es	other	neutral	Compré dos vasos
+es	other	neutral	Pedí el color verde
+es	other	neutral	El pedido es del martes
+es	other	neutral	Qué tamaños tienen
+es	other	neutral	El artículo es de madera
+en	delivery	positive	The driver left the parcel in our chosen safe spot
+en	delivery	positive	It turned up before the estimated delivery window
+en	delivery	positive	The carrier kept me informed from dispatch to the doorstep
+en	delivery	negative	My package went to the building across town
+en	delivery	negative	The driver left my purchase outside in the rain
+en	delivery	negative	The parcel was marked delivered but it is nowhere to be found
+en	delivery	negative	The delivery missed my son's birthday
+en	packaging	positive	Foam sleeves kept each piece from touching its neighbor
+en	packaging	positive	There was plenty of cushioning inside the parcel
+en	packaging	negative	Both bowls were loose in the carton with almost no padding
+en	packaging	negative	The parcel tape had come off before I collected it
+en	packaging	negative	The glass had no protection at all
+en	product	positive	The stitching stood up to a month of washing
+en	product	positive	It looks just like the photographs on the shop page
+en	product	positive	The finish is even and the clasp feels reliable
+en	product	negative	The socket stopped working the second time I used it
+en	product	negative	The advertised dimensions were way off
+en	product	negative	The paint started to peel the first evening
+en	product	negative	The chair rocks even on level ground
+en	checkout	positive	I checked out in seconds without reentering my details
+en	checkout	positive	Paying with my phone took a single tap
+en	checkout	negative	At payment the screen stayed blank
+en	checkout	negative	The order form wiped my address each time I pressed continue
+en	checkout	negative	The website sent me in circles when I tried to pay
+en	price_billing	positive	The basket total was exactly what I had budgeted
+en	price_billing	positive	The coupon brought the total down just as advertised
+en	price_billing	negative	The bank statement shows two debits for a single purchase
+en	price_billing	negative	An extra service charge appeared after I paid
+en	price_billing	negative	The price tag and receipt disagree
+en	returns_refunds	positive	An employee processed the exchange immediately
+en	returns_refunds	positive	The money was back in my account the next morning
+en	returns_refunds	negative	I sent the kettle back weeks ago and the credit is missing
+en	returns_refunds	negative	The shop rejected the return even with the receipt
+en	returns_refunds	negative	I cannot download a shipping label for the exchange
+en	support	positive	The person on the chat walked me through every step
+en	support	positive	An adviser followed up to make sure the issue was resolved
+en	support	negative	My email has gone unanswered for several days
+en	support	negative	The helpline passed me from one person to another
+en	support	negative	The chat agent closed the conversation without helping
+en	other	positive	I would happily shop here again
+en	other	negative	I regret giving this store a try
+en	other	neutral	The purchase includes three items
+en	other	neutral	The receipt lists the capacity in litres
+en	other	neutral	I used the website on Saturday
+es	delivery	positive	El repartidor respetó el horario acordado
+es	delivery	negative	El transportista dejó el pedido en otra calle
+es	packaging	positive	Cada pieza llevaba relleno protector
+es	packaging	negative	El paquete venía sin protección
+es	product	positive	El acabado tiene muy buena pinta
+es	product	negative	El mecanismo dejó de funcionar al segundo día
+es	checkout	positive	Pagué desde el teléfono sin complicaciones
+es	checkout	negative	La pantalla se queda en blanco al pagar
+es	price_billing	positive	El importe coincidió con el presupuesto
+es	price_billing	negative	Apareció una tarifa que nadie había mencionado
+es	returns_refunds	positive	Recuperé el dinero el mismo día
+es	returns_refunds	negative	Me rechazaron el cambio a pesar de llevar el recibo
+es	support	positive	La asesora me orientó con paciencia
+es	support	negative	El correo lleva varios días sin contestación
+es	other	positive	Volvería a esta tienda sin dudar
+es	other	negative	La experiencia me dejó muy mal sabor de boca
+es	other	neutral	El modelo que elegí tiene dos piezas

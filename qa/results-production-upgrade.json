@@ -1,0 +1,40 @@
+{
+  "target": "https://growathon-2026-review-desk.vercel.app",
+  "measuredAt": "2026-12-24T07:56:52.611Z",
+  "fixtureSha256": "9605489a7e4804db0060dd80b039d256b5687b9441e4243e95396711191a19e3",
+  "engines": {
+    "chromium": {
+      "version": "149.0.7827.55",
+      "resumedModel": "shop-review-knn-en-es-1",
+      "previouslyAnalyzed": 8,
+      "analyzedAfterResume": 9,
+      "resumedCategory": "other",
+      "archivedReportUnchanged": true,
+      "archivedMarkdownUnchanged": true,
+      "freshModel": "shop-review-knn-en-es-2",
+      "freshCategoryForSameText": "price_billing"
+    },
+    "firefox": {
+      "version": "151.0",
+      "resumedModel": "shop-review-knn-en-es-1",
+      "previouslyAnalyzed": 8,
+      "analyzedAfterResume": 9,
+      "resumedCategory": "other",
+      "archivedReportUnchanged": true,
+      "archivedMarkdownUnchanged": true,
+      "freshModel": "shop-review-knn-en-es-2",
+      "freshCategoryForSameText": "price_billing"
+    },
+    "webkit": {
+      "version": "26.5",
+      "resumedModel": "shop-review-knn-en-es-1",
+      "previouslyAnalyzed": 8,
+      "analyzedAfterResume": 9,
+      "resumedCategory": "other",
+      "archivedReportUnchanged": true,
+      "archivedMarkdownUnchanged": true,
+      "freshModel": "shop-review-knn-en-es-2",
+      "freshCategoryForSameText": "price_billing"
+    }
+  }
+}

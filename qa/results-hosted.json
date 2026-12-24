@@ -1,0 +1,349 @@
+{
+  "measuredAt": "2026-12-24T07:56:28.232Z",
+  "target": "hosted",
+  "engines": {
+    "chromium": "149.0.7827.55",
+    "firefox": "151.0",
+    "webkit": "26.5"
+  },
+  "models": {
+    "chromium": "shop-review-knn-en-es-2",
+    "firefox": "shop-review-knn-en-es-2",
+    "webkit": "shop-review-knn-en-es-2"
+  },
+  "checks": [
+    {
+      "engine": "chromium",
+      "name": "Empty history and one-click sample exploration",
+      "status": "pass",
+      "ms": 1273
+    },
+    {
+      "engine": "chromium",
+      "name": "Keyboard intake, accessible controls and sample diagnostics",
+      "status": "pass",
+      "ms": 1467
+    },
+    {
+      "engine": "chromium",
+      "name": "Improvement report, exact citations, strengths, ranking and count reconciliation",
+      "status": "pass",
+      "ms": 1890
+    },
+    {
+      "engine": "chromium",
+      "name": "Keyboard drill-down reconciles Delivery to three cited complaints and restores its priority",
+      "status": "pass",
+      "ms": 1712
+    },
+    {
+      "engine": "chromium",
+      "name": "Narrow-screen source navigation preserves individual citations and single-review priorities",
+      "status": "pass",
+      "ms": 1611
+    },
+    {
+      "engine": "chromium",
+      "name": "Audited correction, prior revision export, stale edit and period comparison",
+      "status": "pass",
+      "ms": 3930
+    },
+    {
+      "engine": "chromium",
+      "name": "Drag and drop, praise-only results and unavailable dates",
+      "status": "pass",
+      "ms": 1632
+    },
+    {
+      "engine": "chromium",
+      "name": "Malformed, over-limit and header-only CSV with recoverable empty report",
+      "status": "pass",
+      "ms": 2525
+    },
+    {
+      "engine": "chromium",
+      "name": "Custom upload with repeated IDs, conflicts, redaction and English/Spanish evidence",
+      "status": "pass",
+      "ms": 1755
+    },
+    {
+      "engine": "chromium",
+      "name": "History, refresh, cancel deletion, confirm deletion and post-deletion navigation",
+      "status": "pass",
+      "ms": 1670
+    },
+    {
+      "engine": "chromium",
+      "name": "Hosted workspace isolation and reload durability",
+      "status": "pass",
+      "ms": 1828
+    },
+    {
+      "engine": "chromium",
+      "name": "Phone, tablet and desktop layout plus portrait workflow",
+      "status": "pass",
+      "ms": 1760
+    },
+    {
+      "engine": "chromium",
+      "name": "WCAG A/AA automated audit: intake",
+      "status": "pass",
+      "ms": 426
+    },
+    {
+      "engine": "chromium",
+      "name": "WCAG A/AA automated audit: preview",
+      "status": "pass",
+      "ms": 755
+    },
+    {
+      "engine": "chromium",
+      "name": "WCAG A/AA automated audit: overview",
+      "status": "pass",
+      "ms": 1806
+    },
+    {
+      "engine": "chromium",
+      "name": "WCAG A/AA automated audit: evidence",
+      "status": "pass",
+      "ms": 1703
+    },
+    {
+      "engine": "chromium",
+      "name": "WCAG A/AA automated audit: priority evidence",
+      "status": "pass",
+      "ms": 1856
+    },
+    {
+      "engine": "chromium",
+      "name": "WCAG A/AA automated audit: periods",
+      "status": "pass",
+      "ms": 1866
+    },
+    {
+      "engine": "chromium",
+      "name": "WCAG A/AA automated audit: revisions",
+      "status": "pass",
+      "ms": 1855
+    },
+    {
+      "engine": "chromium",
+      "name": "WCAG A/AA automated audit: history",
+      "status": "pass",
+      "ms": 762
+    },
+    {
+      "engine": "chromium",
+      "name": "No uncaught browser exceptions or unexpected console errors",
+      "status": "pass",
+      "ms": 0
+    },
+    {
+      "engine": "firefox",
+      "name": "Empty history and one-click sample exploration",
+      "status": "pass",
+      "ms": 3196
+    },
+    {
+      "engine": "firefox",
+      "name": "Keyboard intake, accessible controls and sample diagnostics",
+      "status": "pass",
+      "ms": 1825
+    },
+    {
+      "engine": "firefox",
+      "name": "Improvement report, exact citations, strengths, ranking and count reconciliation",
+      "status": "pass",
+      "ms": 1845
+    },
+    {
+      "engine": "firefox",
+      "name": "Keyboard drill-down reconciles Delivery to three cited complaints and restores its priority",
+      "status": "pass",
+      "ms": 1841
+    },
+    {
+      "engine": "firefox",
+      "name": "Narrow-screen source navigation preserves individual citations and single-review priorities",
+      "status": "pass",
+      "ms": 1861
+    },
+    {
+      "engine": "firefox",
+      "name": "Audited correction, prior revision export, stale edit and period comparison",
+      "status": "pass",
+      "ms": 4837
+    },
+    {
+      "engine": "firefox",
+      "name": "Drag and drop, praise-only results and unavailable dates",
+      "status": "pass",
+      "ms": 1901
+    },
+    {
+      "engine": "firefox",
+      "name": "Malformed, over-limit and header-only CSV with recoverable empty report",
+      "status": "pass",
+      "ms": 2372
+    },
+    {
+      "engine": "firefox",
+      "name": "Custom upload with repeated IDs, conflicts, redaction and English/Spanish evidence",
+      "status": "pass",
+      "ms": 1897
+    },
+    {
+      "engine": "firefox",
+      "name": "History, refresh, cancel deletion, confirm deletion and post-deletion navigation",
+      "status": "pass",
+      "ms": 2370
+    },
+    {
+      "engine": "firefox",
+      "name": "Hosted workspace isolation and reload durability",
+      "status": "pass",
+      "ms": 2474
+    },
+    {
+      "engine": "firefox",
+      "name": "Phone, tablet and desktop layout plus portrait workflow",
+      "status": "pass",
+      "ms": 2202
+    },
+    {
+      "engine": "firefox",
+      "name": "No uncaught browser exceptions or unexpected console errors",
+      "status": "pass",
+      "ms": 0
+    },
+    {
+      "engine": "webkit",
+      "name": "Empty history and one-click sample exploration",
+      "status": "pass",
+      "ms": 1958
+    },
+    {
+      "engine": "webkit",
+      "name": "Keyboard intake, accessible controls and sample diagnostics",
+      "status": "pass",
+      "ms": 1385
+    },
+    {
+      "engine": "webkit",
+      "name": "Improvement report, exact citations, strengths, ranking and count reconciliation",
+      "status": "pass",
+      "ms": 1944
+    },
+    {
+      "engine": "webkit",
+      "name": "Keyboard drill-down reconciles Delivery to three cited complaints and restores its priority",
+      "status": "pass",
+      "ms": 1896
+    },
+    {
+      "engine": "webkit",
+      "name": "Narrow-screen source navigation preserves individual citations and single-review priorities",
+      "status": "pass",
+      "ms": 2097
+    },
+    {
+      "engine": "webkit",
+      "name": "Audited correction, prior revision export, stale edit and period comparison",
+      "status": "pass",
+      "ms": 6149
+    },
+    {
+      "engine": "webkit",
+      "name": "Drag and drop, praise-only results and unavailable dates",
+      "status": "pass",
+      "ms": 1933
+    },
+    {
+      "engine": "webkit",
+      "name": "Malformed, over-limit and header-only CSV with recoverable empty report",
+      "status": "pass",
+      "ms": 2726
+    },
+    {
+      "engine": "webkit",
+      "name": "Custom upload with repeated IDs, conflicts, redaction and English/Spanish evidence",
+      "status": "pass",
+      "ms": 1837
+    },
+    {
+      "engine": "webkit",
+      "name": "History, refresh, cancel deletion, confirm deletion and post-deletion navigation",
+      "status": "pass",
+      "ms": 2343
+    },
+    {
+      "engine": "webkit",
+      "name": "Hosted workspace isolation and reload durability",
+      "status": "pass",
+      "ms": 2053
+    },
+    {
+      "engine": "webkit",
+      "name": "Phone, tablet and desktop layout plus portrait workflow",
+      "status": "pass",
+      "ms": 2358
+    },
+    {
+      "engine": "webkit",
+      "name": "No uncaught browser exceptions or unexpected console errors",
+      "status": "pass",
+      "ms": 0
+    }
+  ],
+  "accessibility": [
+    {
+      "engine": "chromium",
+      "screen": "intake",
+      "rulesPassed": 23,
+      "violations": []
+    },
+    {
+      "engine": "chromium",
+      "screen": "preview",
+      "rulesPassed": 26,
+      "violations": []
+    },
+    {
+      "engine": "chromium",
+      "screen": "overview",
+      "rulesPassed": 26,
+      "violations": []
+    },
+    {
+      "engine": "chromium",
+      "screen": "evidence",
+      "rulesPassed": 24,
+      "violations": []
+    },
+    {
+      "engine": "chromium",
+      "screen": "priority evidence",
+      "rulesPassed": 24,
+      "violations": []
+    },
+    {
+      "engine": "chromium",
+      "screen": "periods",
+      "rulesPassed": 23,
+      "violations": []
+    },
+    {
+      "engine": "chromium",
+      "screen": "revisions",
+      "rulesPassed": 21,
+      "violations": []
+    },
+    {
+      "engine": "chromium",
+      "screen": "history",
+      "rulesPassed": 21,
+      "violations": []
+    }
+  ],
+  "origin": "https://growathon-2026-review-desk.vercel.app"
+}

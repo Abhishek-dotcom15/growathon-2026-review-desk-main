@@ -1,0 +1,42 @@
+{
+  "measured_at": "2026-12-24T07:59:33.279224+00:00",
+  "origin": "https://growathon-2026-review-desk.vercel.app",
+  "model": "shop-review-knn-en-es-2",
+  "version": "review-en-es-1/schema-1/taxonomy-1/redaction-1/local-2",
+  "bytes_csv": 101362,
+  "rows": 50,
+  "chars_per_review": 2000,
+  "public_seconds": 7.725,
+  "desktop_seconds": 2.576,
+  "requests": 8,
+  "step_seconds": [
+    0.88,
+    1.181,
+    0.917,
+    1.041,
+    0.867,
+    0.863,
+    0.868
+  ],
+  "coverage": {
+    "analyzed": 50,
+    "pending": 0,
+    "processing": 0,
+    "needs_inspection": 0,
+    "eligible": 50,
+    "partial": false
+  },
+  "categories": {
+    "delivery": 26,
+    "checkout": 8,
+    "packaging": 8
+  },
+  "sentiments": {
+    "positive": 8,
+    "negative": 25,
+    "mixed": 9,
+    "neutral": 8
+  },
+  "complaint_reviews": 34,
+  "praise_reviews": 17
+}

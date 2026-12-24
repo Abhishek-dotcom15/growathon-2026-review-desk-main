@@ -1,0 +1,669 @@
+{
+  "provider": {
+    "provider": "local",
+    "model": "shop-review-knn-en-es-2",
+    "version": "review-en-es-1/schema-1/taxonomy-1/redaction-1/local-2"
+  },
+  "measured_at": "2026-12-24T07:52:34.679326+00:00",
+  "holdout_sha256": "d7e29ab77785cf3de33f1a5836d94ea472ef827a21b681161278e11dd41234f3",
+  "challenge_sha256": "68137014fe209d3fed29f412da4fc5987acbd75a91e99bbbd796f87623f32a01",
+  "en": {
+    "size": 40,
+    "analyzed": 36,
+    "coverage": 0.9,
+    "needs_inspection": 4,
+    "states": {
+      "needs_inspection": 4,
+      "analyzed": 36
+    },
+    "run_status": "completed",
+    "run_reason": null,
+    "attempts": 40,
+    "tokens": 0,
+    "sentiment_macro_f1": 0.8138,
+    "sentiments": {
+      "positive": {
+        "tp": 6,
+        "fp": 3,
+        "fn": 4,
+        "support": 10,
+        "precision": 0.6667,
+        "recall": 0.6,
+        "f1": 0.6316
+      },
+      "negative": {
+        "tp": 9,
+        "fp": 1,
+        "fn": 1,
+        "support": 10,
+        "precision": 0.9,
+        "recall": 0.9,
+        "f1": 0.9
+      },
+      "mixed": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 3,
+        "support": 10,
+        "precision": 1.0,
+        "recall": 0.7,
+        "f1": 0.8235
+      },
+      "neutral": {
+        "tp": 9,
+        "fp": 1,
+        "fn": 1,
+        "support": 10,
+        "precision": 0.9,
+        "recall": 0.9,
+        "f1": 0.9
+      }
+    },
+    "complaint_micro": {
+      "tp": 16,
+      "fp": 4,
+      "fn": 5,
+      "support": 21,
+      "precision": 0.8,
+      "recall": 0.7619,
+      "f1": 0.7805
+    },
+    "categories": {
+      "delivery": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 1,
+        "support": 4,
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1": 0.8571
+      },
+      "packaging": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 1,
+        "support": 4,
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1": 0.8571
+      },
+      "product": {
+        "tp": 3,
+        "fp": 1,
+        "fn": 0,
+        "support": 3,
+        "precision": 0.75,
+        "recall": 1.0,
+        "f1": 0.8571
+      },
+      "checkout": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "support": 2,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "price_billing": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 2,
+        "support": 3,
+        "precision": 1.0,
+        "recall": 0.3333,
+        "f1": 0.5
+      },
+      "returns_refunds": {
+        "tp": 1,
+        "fp": 3,
+        "fn": 1,
+        "support": 2,
+        "precision": 0.25,
+        "recall": 0.5,
+        "f1": 0.3333
+      },
+      "support": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "support": 2,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "other": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "blocker_micro": {
+      "tp": 0,
+      "fp": 1,
+      "fn": 1,
+      "support": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "errors": [
+      {
+        "id": "H1",
+        "text": "The teapot pours cleanly without dripping.",
+        "expected": "positive",
+        "predicted": "abstain",
+        "expected_complaints": [],
+        "predicted_complaints": [],
+        "expected_blockers": [],
+        "predicted_blockers": [],
+        "evidence": [],
+        "state": "needs_inspection",
+        "reason": "ambiguous"
+      },
+      {
+        "id": "H4",
+        "text": "Paying on my phone was a breeze.",
+        "expected": "positive",
+        "predicted": "neutral",
+        "expected_complaints": [],
+        "predicted_complaints": [],
+        "expected_blockers": [],
+        "predicted_blockers": [],
+        "evidence": [],
+        "state": "analyzed",
+        "reason": null
+      },
+      {
+        "id": "H6",
+        "text": "The exchange was hassle-free.",
+        "expected": "positive",
+        "predicted": "negative",
+        "expected_complaints": [],
+        "predicted_complaints": [
+          "returns_refunds"
+        ],
+        "expected_blockers": [],
+        "predicted_blockers": [],
+        "evidence": [
+          {
+            "category": "returns_refunds",
+            "polarity": "negative",
+            "quote": "The exchange was hassle-free",
+            "blocked": false,
+            "start": 0,
+            "end": 28
+          }
+        ],
+        "state": "analyzed",
+        "reason": null
+      },
+      {
+        "id": "H7",
+        "text": "Your agent patiently explained what to do.",
+        "expected": "positive",
+        "predicted": "abstain",
+        "expected_complaints": [],
+        "predicted_complaints": [],
+        "expected_blockers": [],
+        "predicted_blockers": [],
+        "evidence": [],
+        "state": "needs_inspection",
+        "reason": "ambiguous"
+      },
+      {
+        "id": "H14",
+        "text": "The payment screen kept spinning and I could not finish my order.",
+        "expected": "negative",
+        "predicted": "negative",
+        "expected_complaints": [
+          "checkout"
+        ],
+        "predicted_complaints": [
+          "checkout",
+          "product"
+        ],
+        "expected_blockers": [
+          "checkout"
+        ],
+        "predicted_blockers": [
+          "product"
+        ],
+        "evidence": [
+          {
+            "category": "checkout",
+            "polarity": "negative",
+            "quote": "The payment screen kept spinning",
+            "blocked": false,
+            "start": 0,
+            "end": 32
+          },
+          {
+            "category": "product",
+            "polarity": "negative",
+            "quote": "I could not finish my order",
+            "blocked": true,
+            "start": 37,
+            "end": 64
+          }
+        ],
+        "state": "analyzed",
+        "reason": null
+      },
+      {
+        "id": "H15",
+        "text": "An unexplained fee turned up on my bill.",
+        "expected": "negative",
+        "predicted": "abstain",
+        "expected_complaints": [
+          "price_billing"
+        ],
+        "predicted_complaints": [],
+        "expected_blockers": [],
+        "predicted_blockers": [],
+        "evidence": [],
+        "state": "needs_inspection",
+        "reason": "ambiguous"
+      },
+      {
+        "id": "H20",
+        "text": "The order was late. It was late again on the replacement.",
+        "expected": "negative",
+        "predicted": "negative",
+        "expected_complaints": [
+          "delivery"
+        ],
+        "predicted_complaints": [
+          "delivery",
+          "returns_refunds"
+        ],
+        "expected_blockers": [],
+        "predicted_blockers": [],
+        "evidence": [
+          {
+            "category": "delivery",
+            "polarity": "negative",
+            "quote": "The order was late",
+            "blocked": false,
+            "start": 0,
+            "end": 18
+          },
+          {
+            "category": "returns_refunds",
+            "polarity": "negative",
+            "quote": "It was late again on the replacement",
+            "blocked": false,
+            "start": 20,
+            "end": 56
+          }
+        ],
+        "state": "analyzed",
+        "reason": null
+      },
+      {
+        "id": "H22",
+        "text": "The parcel arrived promptly, but the cardboard box was soaking wet.",
+        "expected": "mixed",
+        "predicted": "positive",
+        "expected_complaints": [
+          "packaging"
+        ],
+        "predicted_complaints": [],
+        "expected_blockers": [],
+        "predicted_blockers": [],
+        "evidence": [
+          {
+            "category": "delivery",
+            "polarity": "positive",
+            "quote": "The parcel arrived promptly",
+            "blocked": false,
+            "start": 0,
+            "end": 27
+          }
+        ],
+        "state": "analyzed",
+        "reason": null
+      },
+      {
+        "id": "H23",
+        "text": "Support was kind. The refund still has not arrived.",
+        "expected": "mixed",
+        "predicted": "positive",
+        "expected_complaints": [
+          "returns_refunds"
+        ],
+        "predicted_complaints": [],
+        "expected_blockers": [],
+        "predicted_blockers": [],
+        "evidence": [
+          {
+            "category": "support",
+            "polarity": "positive",
+            "quote": "Support was kind",
+            "blocked": false,
+            "start": 0,
+            "end": 16
+          }
+        ],
+        "state": "analyzed",
+        "reason": null
+      },
+      {
+        "id": "H24",
+        "text": "Payment was easy but the final bill included a surprise surcharge.",
+        "expected": "mixed",
+        "predicted": "positive",
+        "expected_complaints": [
+          "price_billing"
+        ],
+        "predicted_complaints": [],
+        "expected_blockers": [],
+        "predicted_blockers": [],
+        "evidence": [
+          {
+            "category": "checkout",
+            "polarity": "positive",
+            "quote": "Payment was easy",
+            "blocked": false,
+            "start": 0,
+            "end": 16
+          }
+        ],
+        "state": "analyzed",
+        "reason": null
+      },
+      {
+        "id": "H26",
+        "text": "The first delivery was prompt but the replacement shipment was late.",
+        "expected": "mixed",
+        "predicted": "mixed",
+        "expected_complaints": [
+          "delivery"
+        ],
+        "predicted_complaints": [
+          "returns_refunds"
+        ],
+        "expected_blockers": [],
+        "predicted_blockers": [],
+        "evidence": [
+          {
+            "category": "delivery",
+            "polarity": "positive",
+            "quote": "The first delivery was prompt",
+            "blocked": false,
+            "start": 0,
+            "end": 29
+          },
+          {
+            "category": "returns_refunds",
+            "polarity": "negative",
+            "quote": "the replacement shipment was late",
+            "blocked": false,
+            "start": 34,
+            "end": 67
+          }
+        ],
+        "state": "analyzed",
+        "reason": null
+      },
+      {
+        "id": "H37",
+        "text": "The shop sent a return label by email.",
+        "expected": "neutral",
+        "predicted": "abstain",
+        "expected_complaints": [],
+        "predicted_complaints": [],
+        "expected_blockers": [],
+        "predicted_blockers": [],
+        "evidence": [],
+        "state": "needs_inspection",
+        "reason": "ambiguous"
+      }
+    ]
+  },
+  "es": {
+    "size": 16,
+    "analyzed": 15,
+    "coverage": 0.9375,
+    "needs_inspection": 1,
+    "states": {
+      "analyzed": 15,
+      "needs_inspection": 1
+    },
+    "run_status": "completed",
+    "run_reason": null,
+    "attempts": 16,
+    "tokens": 0,
+    "sentiment_macro_f1": 0.9018,
+    "sentiments": {
+      "positive": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "support": 4,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "negative": {
+        "tp": 3,
+        "fp": 1,
+        "fn": 1,
+        "support": 4,
+        "precision": 0.75,
+        "recall": 0.75,
+        "f1": 0.75
+      },
+      "mixed": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 1,
+        "support": 4,
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1": 0.8571
+      },
+      "neutral": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "support": 4,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "complaint_micro": {
+      "tp": 7,
+      "fp": 0,
+      "fn": 1,
+      "support": 8,
+      "precision": 1.0,
+      "recall": 0.875,
+      "f1": 0.9333
+    },
+    "categories": {
+      "delivery": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "support": 2,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "packaging": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "product": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "checkout": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "support": 0,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0
+      },
+      "price_billing": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "support": 2,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "returns_refunds": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "support": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "support": 1,
+        "precision": 0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "other": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "support": 0,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0
+      }
+    },
+    "blocker_micro": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "support": 0,
+      "precision": 0,
+      "recall": 0,
+      "f1": 0
+    },
+    "errors": [
+      {
+        "id": "H48",
+        "text": "El soporte nunca contestó mi mensaje.",
+        "expected": "negative",
+        "predicted": "abstain",
+        "expected_complaints": [
+          "support"
+        ],
+        "predicted_complaints": [],
+        "expected_blockers": [],
+        "predicted_blockers": [],
+        "evidence": [],
+        "state": "needs_inspection",
+        "reason": "ambiguous"
+      },
+      {
+        "id": "H52",
+        "text": "Me gustó el jarrón, pero había un cargo inesperado.",
+        "expected": "mixed",
+        "predicted": "negative",
+        "expected_complaints": [
+          "price_billing"
+        ],
+        "predicted_complaints": [
+          "price_billing"
+        ],
+        "expected_blockers": [],
+        "predicted_blockers": [],
+        "evidence": [
+          {
+            "category": "price_billing",
+            "polarity": "negative",
+            "quote": "había un cargo inesperado",
+            "blocked": false,
+            "start": 25,
+            "end": 50
+          }
+        ],
+        "state": "analyzed",
+        "reason": null
+      }
+    ]
+  },
+  "challenge": {
+    "size": 6,
+    "states": {
+      "needs_inspection": 4,
+      "analyzed": 2
+    },
+    "errors": [
+      {
+        "id": "C4",
+        "text": "Well, that was something.",
+        "expected": "abstain",
+        "predicted": "positive",
+        "expected_complaints": [],
+        "predicted_complaints": [],
+        "expected_blockers": [],
+        "predicted_blockers": [],
+        "evidence": [
+          {
+            "category": "other",
+            "polarity": "positive",
+            "quote": "Well",
+            "blocked": false,
+            "start": 0,
+            "end": 4
+          }
+        ],
+        "state": "analyzed",
+        "reason": null
+      },
+      {
+        "id": "C5",
+        "text": "Sure. Perfect. Whatever.",
+        "expected": "abstain",
+        "predicted": "positive",
+        "expected_complaints": [],
+        "predicted_complaints": [],
+        "expected_blockers": [],
+        "predicted_blockers": [],
+        "evidence": [
+          {
+            "category": "other",
+            "polarity": "positive",
+            "quote": "Perfect",
+            "blocked": false,
+            "start": 6,
+            "end": 13
+          }
+        ],
+        "state": "analyzed",
+        "reason": null
+      }
+    ]
+  }
+}

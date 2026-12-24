@@ -1,0 +1,33 @@
+{
+  "target": "https://growathon-2026-review-desk.vercel.app",
+  "measuredAt": "2026-12-24T07:56:27.559Z",
+  "engines": {
+    "chromium": {
+      "passed": [
+        "A mid-analysis reload retains eight results and resumes to twelve",
+        "A second tab shares this profile’s run; another visitor cannot open it by ID",
+        "Concurrent edits commit exactly once and preserve the previous immutable revision",
+        "The real download contains the selected corrected revision and its source-backed denominator",
+        "Deletion persists across reloads without page exceptions"
+      ]
+    },
+    "firefox": {
+      "passed": [
+        "A mid-analysis reload retains eight results and resumes to twelve",
+        "A second tab shares this profile’s run; another visitor cannot open it by ID",
+        "Concurrent edits commit exactly once and preserve the previous immutable revision",
+        "The real download contains the selected corrected revision and its source-backed denominator",
+        "Deletion persists across reloads without page exceptions"
+      ]
+    },
+    "webkit": {
+      "passed": [
+        "A mid-analysis reload retains eight results and resumes to twelve",
+        "A second tab shares this profile’s run; another visitor cannot open it by ID",
+        "Concurrent edits commit exactly once and preserve the previous immutable revision",
+        "The real download contains the selected corrected revision and its source-backed denominator",
+        "Deletion persists across reloads without page exceptions"
+      ]
+    }
+  }
+}

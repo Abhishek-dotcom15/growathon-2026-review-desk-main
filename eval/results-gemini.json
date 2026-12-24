@@ -1,0 +1,350 @@
+{
+  "provider": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "version": "review-en-es-2/schema-2/taxonomy-1/redaction-1"
+  },
+  "measured_at": "2026-12-24T06:46:19.626814+00:00",
+  "holdout_sha256": "d7e29ab77785cf3de33f1a5836d94ea472ef827a21b681161278e11dd41234f3",
+  "challenge_sha256": "68137014fe209d3fed29f412da4fc5987acbd75a91e99bbbd796f87623f32a01",
+  "en": {
+    "size": 40,
+    "analyzed": 40,
+    "coverage": 1.0,
+    "needs_inspection": 0,
+    "states": {
+      "analyzed": 40
+    },
+    "run_status": "completed",
+    "run_reason": null,
+    "attempts": 42,
+    "tokens": 19814,
+    "sentiment_macro_f1": 0.9749,
+    "sentiments": {
+      "positive": {
+        "tp": 9,
+        "fp": 0,
+        "fn": 1,
+        "support": 10,
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1": 0.9474
+      },
+      "negative": {
+        "tp": 10,
+        "fp": 0,
+        "fn": 0,
+        "support": 10,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "mixed": {
+        "tp": 10,
+        "fp": 0,
+        "fn": 0,
+        "support": 10,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "neutral": {
+        "tp": 10,
+        "fp": 1,
+        "fn": 0,
+        "support": 10,
+        "precision": 0.9091,
+        "recall": 1.0,
+        "f1": 0.9524
+      }
+    },
+    "complaint_micro": {
+      "tp": 21,
+      "fp": 0,
+      "fn": 0,
+      "support": 21,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "categories": {
+      "delivery": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "support": 4,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "packaging": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "support": 4,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "product": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "support": 3,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "checkout": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "support": 2,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "price_billing": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "support": 3,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "returns_refunds": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "support": 2,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "support": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "support": 2,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "other": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "blocker_micro": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "support": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "errors": [
+      {
+        "id": "H10",
+        "text": "There were no problems with the delivery.",
+        "expected": "positive",
+        "predicted": "neutral",
+        "expected_complaints": [],
+        "predicted_complaints": [],
+        "expected_blockers": [],
+        "predicted_blockers": [],
+        "evidence": [],
+        "state": "analyzed",
+        "reason": null
+      }
+    ]
+  },
+  "es": {
+    "size": 16,
+    "analyzed": 16,
+    "coverage": 1.0,
+    "needs_inspection": 0,
+    "states": {
+      "analyzed": 16
+    },
+    "run_status": "completed",
+    "run_reason": null,
+    "attempts": 16,
+    "tokens": 7883,
+    "sentiment_macro_f1": 1.0,
+    "sentiments": {
+      "positive": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "support": 4,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "negative": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "support": 4,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "mixed": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "support": 4,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "neutral": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "support": 4,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "complaint_micro": {
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "support": 8,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "categories": {
+      "delivery": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "support": 2,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "packaging": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "product": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "checkout": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "support": 0,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0
+      },
+      "price_billing": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "support": 2,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "returns_refunds": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "support": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "other": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "support": 0,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0
+      }
+    },
+    "blocker_micro": {
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "support": 0,
+      "precision": 0.0,
+      "recall": 0,
+      "f1": 0.0
+    },
+    "errors": [
+      {
+        "id": "H48",
+        "text": "El soporte nunca contestó mi mensaje.",
+        "expected": "negative",
+        "predicted": "negative",
+        "expected_complaints": [
+          "support"
+        ],
+        "predicted_complaints": [
+          "support"
+        ],
+        "expected_blockers": [],
+        "predicted_blockers": [
+          "support"
+        ],
+        "evidence": [
+          {
+            "category": "support",
+            "polarity": "negative",
+            "quote": "El soporte nunca contestó mi mensaje.",
+            "blocked": true,
+            "start": 0,
+            "end": 37
+          }
+        ],
+        "state": "analyzed",
+        "reason": null
+      }
+    ]
+  },
+  "challenge": {
+    "size": 6,
+    "states": {
+      "needs_inspection": 6
+    },
+    "errors": []
+  }
+}

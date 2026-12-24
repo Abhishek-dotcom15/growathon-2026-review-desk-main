@@ -1,0 +1,13 @@
+{
+  "name": "review-desk-browser-qa",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Repeatable browser acceptance and accessibility checks for Review Desk",
+  "scripts": {
+    "test": "node browser.cjs"
+  },
+  "devDependencies": {
+    "axe-core": "4.10.3",
+    "playwright": "1.61.1"
+  }
+}

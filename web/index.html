@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f7f3">
+  <meta name="description" content="Review workspace for finding recurring complaints, checking customer evidence and sharing an improvement report.">
+  <title>Review Desk · Customer feedback</title>
+  <link rel="stylesheet" href="/assets/workspace.css">
+  <script defer src="/assets/workspace.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to workspace</a>
+  <header class="masthead">
+    <div class="shell header-inner">
+      <a class="brand" href="/" aria-label="Review Desk home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>Review Desk</a>
+      <nav aria-label="Workspace navigation">
+        <button id="nav-workspace" class="nav-link current" aria-current="page">Workspace</button>
+        <button id="nav-history" class="nav-link">Run history <span id="history-count" class="count" hidden></span></button>
+      </nav>
+      <span class="local-indicator"><i aria-hidden="true"></i><span id="environment-label">Local workspace</span></span>
+    </div>
+  </header>
+  <main id="main" class="shell main" tabindex="-1">
+    <div id="notice" role="alert" class="notice" hidden></div>
+    <div id="announcer" role="status" class="sr-only" aria-live="polite"></div>
+
+    <section id="intake-view">
+      <header class="page-head intake-head"><p class="eyebrow">Customer feedback analyzer</p>
+        <h1>Review <em>workspace</em></h1>
+        <p class="lede">Find what needs fixing, what customers love, and the reviews behind each finding.</p>
+      </header>
+      <aside class="sample-snapshot" aria-labelledby="snapshot-title">
+        <div class="snapshot-head"><p>Synthetic sample</p><span>6 reviews</span></div>
+        <h2 id="snapshot-title">Homeware complaints</h2>
+        <div class="sample-bars" aria-label="Reviews with complaints in each category">
+          <div><span>Delivery</span><meter min="0" max="6" value="3" aria-label="Delivery complaints in 3 of 6 reviews"></meter><b>3 / 6</b></div>
+          <div><span>Checkout</span><meter min="0" max="6" value="1" aria-label="Checkout complaints in 1 of 6 reviews"></meter><b>1 / 6</b></div>
+          <div><span>Packaging</span><meter min="0" max="6" value="1" aria-label="Packaging complaints in 1 of 6 reviews"></meter><b>1 / 6</b></div>
+        </div>
+        <button class="sample-open" type="button" id="explore-sample">Explore sample report <span aria-hidden="true">→</span></button>
+      </aside>
+      <div class="intake-grid">
+        <section class="panel import-panel" aria-labelledby="source-title">
+          <div class="panel-head"><h2 id="source-title">Review source</h2><a class="text-link" href="/api/sample.csv" download>Sample CSV <span aria-hidden="true">↓</span></a></div>
+          <div class="panel-body">
+            <div class="drop-zone" id="drop-zone">
+              <span class="sheet-icon" aria-hidden="true"><i></i><b></b></span>
+              <h3 id="source-heading">Drop your review CSV here</h3>
+              <p id="source-info">Import a UTF-8 file or try the homeware sample.</p>
+              <div class="actions centered">
+                <button class="primary" id="choose-file" type="button">Choose CSV</button>
+                <button class="secondary" id="try-sample" type="button">Try sample</button>
+                <input type="file" id="upload" accept=".csv,text/csv" hidden>
+              </div>
+            </div>
+            <div class="source-line"><span>Required <code>text</code></span><span>Up to 50 rows · 1 MiB</span></div>
+            <p class="fine optional-columns">Optional <code>review_id</code> and <code>date</code> (YYYY-MM-DD).</p>
+            <button class="text-link preview-jump" id="jump-preview" type="button" hidden>Inspect redacted preview <span aria-hidden="true">↓</span></button>
+          </div>
+        </section>
+        <aside class="panel settings-panel" aria-labelledby="settings-title">
+          <div class="panel-head"><h2 id="settings-title">Analysis settings</h2></div>
+          <div class="panel-body stack">
+            <div><label for="provider">Analysis model</label><select id="provider">
+              <option value="local">Local classifier</option><option value="gemini">Google Gemini</option><option value="openai">OpenAI</option>
+            </select><p class="fine" id="provider-info">Processes reviews on this computer. No API key required.</p></div>
+            <label class="check" id="consent-wrap" hidden><input id="consent" type="checkbox"> I’m authorized to send the previewed review text to this provider.</label>
+            <div class="settings-bottom"><p class="input-status" id="input-status">Choose a review source to continue.</p>
+              <button class="primary fill" id="analyze" disabled>Analyze reviews <span aria-hidden="true">→</span></button></div>
+          </div>
+        </aside>
+      </div>
+      <section class="panel below" id="preview-panel" hidden aria-labelledby="preview-title">
+        <div class="panel-head"><div><p class="eyebrow">Before analysis</p><h2 id="preview-title" tabindex="-1">Redacted preview</h2></div><span id="source-tag" class="tag"></span></div>
+        <div class="panel-body"><div id="preview-stats" class="metric-grid"></div>
+          <p class="fine">The model receives an opaque review ID and the text shown below. Names and other identifying details can remain in free text.</p>
+          <div id="preview-table" class="table-wrap"></div><div id="preview-diagnostics"></div>
+        </div>
+      </section>
+    </section>
+
+    <section id="progress-view" hidden>
+      <header class="page-head"><p class="eyebrow">Analysis in progress</p><h1>Reading your reviews</h1></header>
+      <div class="panel progress-panel"><div class="panel-body stack" aria-live="polite"><div id="progress-label">Preparing the analysis…</div><progress id="progress-bar" max="1" value="0" aria-labelledby="progress-label"></progress><div id="progress-states" class="chips"></div></div></div>
+    </section>
+
+    <section id="history-view" hidden>
+      <header class="page-head with-action"><div><p class="eyebrow">Saved analyses</p><h1>Run history</h1><p class="lede">Reopen a report, resume a run, or download a previous revision.</p></div><button class="primary new-run">New analysis</button></header>
+      <div class="panel" id="history-list"></div>
+    </section>
+
+    <section id="report-view" hidden>
+      <header class="page-head with-action"><div><p class="eyebrow" id="report-meta"></p><h1>Improvement report</h1><p class="lede" id="report-subtitle"></p></div>
+        <div class="actions"><button class="secondary new-run">New analysis</button><a class="primary" id="export" download>Download report ↓</a></div>
+      </header>
+      <div id="resume-panel" class="callout" hidden></div>
+      <div class="tab-bar" role="group" aria-label="Report sections">
+        <button class="tab active" data-tab="overview">Overview</button><button class="tab" data-tab="evidence">Evidence</button><button class="tab" data-tab="periods">Compare periods</button><button class="tab" data-tab="revisions">Revisions</button>
+      </div>
+      <div id="report-content"></div>
+    </section>
+    <noscript>Enable JavaScript to preview and analyze reviews.</noscript>
+  </main>
+  <dialog id="delete-dialog" aria-labelledby="delete-title"><h2 id="delete-title">Delete this run?</h2><p>Its reviews, corrections, and saved revisions will be removed. Downloaded reports are separate copies.</p><div class="actions"><button class="secondary" id="cancel-delete">Keep run</button><button class="danger" id="confirm-delete">Delete run</button></div></dialog>
+</body>
+</html>

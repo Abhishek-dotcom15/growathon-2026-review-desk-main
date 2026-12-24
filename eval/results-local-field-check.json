@@ -1,0 +1,1003 @@
+{
+  "provider": {
+    "provider": "local",
+    "model": "shop-review-knn-en-es-2",
+    "version": "review-en-es-1/schema-1/taxonomy-1/redaction-1/local-2"
+  },
+  "measured_at": "2026-12-24T07:52:34.731202+00:00",
+  "holdout_sha256": "4b53ebc86eba1626c3a0834abcbd354fead8be9d796c1f8781d2b113d4f20aa8",
+  "challenge_sha256": "68137014fe209d3fed29f412da4fc5987acbd75a91e99bbbd796f87623f32a01",
+  "en": {
+    "size": 40,
+    "analyzed": 32,
+    "coverage": 0.8,
+    "needs_inspection": 8,
+    "states": {
+      "needs_inspection": 8,
+      "analyzed": 32
+    },
+    "run_status": "completed",
+    "run_reason": null,
+    "attempts": 40,
+    "tokens": 0,
+    "sentiment_macro_f1": 0.6586,
+    "sentiments": {
+      "positive": {
+        "tp": 4,
+        "fp": 2,
+        "fn": 6,
+        "support": 10,
+        "precision": 0.6667,
+        "recall": 0.4,
+        "f1": 0.5
+      },
+      "negative": {
+        "tp": 6,
+        "fp": 2,
+        "fn": 4,
+        "support": 10,
+        "precision": 0.75,
+        "recall": 0.6,
+        "f1": 0.6667
+      },
+      "mixed": {
+        "tp": 6,
+        "fp": 1,
+        "fn": 4,
+        "support": 10,
+        "precision": 0.8571,
+        "recall": 0.6,
+        "f1": 0.7059
+      },
+      "neutral": {
+        "tp": 8,
+        "fp": 3,
+        "fn": 2,
+        "support": 10,
+        "precision": 0.7273,
+        "recall": 0.8,
+        "f1": 0.7619
+      }
+    },
+    "complaint_micro": {
+      "tp": 13,
+      "fp": 3,
+      "fn": 10,
+      "support": 23,
+      "precision": 0.8125,
+      "recall": 0.5652,
+      "f1": 0.6667
+    },
+    "categories": {
+      "delivery": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 2,
+        "support": 3,
+        "precision": 1.0,
+        "recall": 0.3333,
+        "f1": 0.5
+      },
+      "packaging": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 2,
+        "support": 3,
+        "precision": 1.0,
+        "recall": 0.3333,
+        "f1": 0.5
+      },
+      "product": {
+        "tp": 3,
+        "fp": 1,
+        "fn": 1,
+        "support": 4,
+        "precision": 0.75,
+        "recall": 0.75,
+        "f1": 0.75
+      },
+      "checkout": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "support": 2,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "price_billing": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 2,
+        "support": 4,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667
+      },
+      "returns_refunds": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "support": 3,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "support": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 2,
+        "support": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "other": {
+        "tp": 1,
+        "fp": 1,
+        "fn": 1,
+        "support": 2,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5
+      }
+    },
+    "blocker_micro": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "support": 3,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "errors": [
+      {
+        "id": "FC-EN-01",
+        "text": "I appreciated the courier bringing the lamp a day before the promised date.",
+        "expected": "positive",
+        "predicted": "abstain",
+        "expected_complaints": [],
+        "predicted_complaints": [],
+        "expected_blockers": [],
+        "predicted_blockers": [],
+        "evidence": [],
+        "state": "needs_inspection",
+        "reason": "ambiguous"
+      },
+      {
+        "id": "FC-EN-02",
+        "text": "My parcel was delivered to a different street even though the address on the order was correct.",
+        "expected": "negative",
+        "predicted": "positive",
+        "expected_complaints": [
+          "delivery"
+        ],
+        "predicted_complaints": [],
+        "expected_blockers": [],
+        "predicted_blockers": [],
+        "evidence": [
+          {
+            "category": "delivery",
+            "polarity": "positive",
+            "quote": "My parcel was delivered to a different street even though the address on the order was correct",
+            "blocked": false,
+            "start": 0,
+            "end": 94
+          }
+        ],
+        "state": "analyzed",
+        "reason": null
+      },
+      {
+        "id": "FC-EN-04",
+        "text": "My order contained two blue cushion covers.",
+        "expected": "neutral",
+        "predicted": "abstain",
+        "expected_complaints": [],
+        "predicted_complaints": [],
+        "expected_blockers": [],
+        "predicted_blockers": [],
+        "evidence": [],
+        "state": "needs_inspection",
+        "reason": "ambiguous"
+      },
+      {
+        "id": "FC-EN-05",
+        "text": "I liked the paper sleeves around every bowl. They kept the bowls from knocking together in the carton.",
+        "expected": "positive",
+        "predicted": "abstain",
+        "expected_complaints": [],
+        "predicted_complaints": [],
+        "expected_blockers": [],
+        "predicted_blockers": [],
+        "evidence": [],
+        "state": "needs_inspection",
+        "reason": "ambiguous"
+      },
+      {
+        "id": "FC-EN-06",
+        "text": "The mailing bag was so flimsy it split at the bottom when I picked it up.",
+        "expected": "negative",
+        "predicted": "negative",
+        "expected_complaints": [
+          "packaging"
+        ],
+        "predicted_complaints": [
+          "other"
+        ],
+        "expected_blockers": [],
+        "predicted_blockers": [],
+        "evidence": [
+          {
+            "category": "other",
+            "polarity": "negative",
+            "quote": "The mailing bag was so flimsy it split at the bottom when I picked it up",
+            "blocked": false,
+            "start": 0,
+            "end": 72
+          }
+        ],
+        "state": "analyzed",
+        "reason": null
+      },
+      {
+        "id": "FC-EN-07",
+        "text": "The kettle pours beautifully. The amount billed was higher than the price I agreed to at checkout.",
+        "expected": "mixed",
+        "predicted": "neutral",
+        "expected_complaints": [
+          "price_billing"
+        ],
+        "predicted_complaints": [],
+        "expected_blockers": [],
+        "predicted_blockers": [],
+        "evidence": [],
+        "state": "analyzed",
+        "reason": null
+      },
+      {
+        "id": "FC-EN-10",
+        "text": "After one wash the hem on the apron came apart.",
+        "expected": "negative",
+        "predicted": "abstain",
+        "expected_complaints": [
+          "product"
+        ],
+        "predicted_complaints": [],
+        "expected_blockers": [],
+        "predicted_blockers": [],
+        "evidence": [],
+        "state": "needs_inspection",
+        "reason": "ambiguous"
+      },
+      {
+        "id": "FC-EN-15",
+        "text": "My parcel arrived exactly when promised, which I appreciated. The outer wrapping was ripped on three sides.",
+        "expected": "mixed",
+        "predicted": "negative",
+        "expected_complaints": [
+          "packaging"
+        ],
+        "predicted_complaints": [
+          "packaging"
+        ],
+        "expected_blockers": [],
+        "predicted_blockers": [],
+        "evidence": [
+          {
+            "category": "packaging",
+            "polarity": "negative",
+            "quote": "The outer wrapping was ripped on three sides",
+            "blocked": false,
+            "start": 62,
+            "end": 106
+          }
+        ],
+        "state": "analyzed",
+        "reason": null
+      },
+      {
+        "id": "FC-EN-17",
+        "text": "I liked seeing the exact total upfront, with tax already included.",
+        "expected": "positive",
+        "predicted": "abstain",
+        "expected_complaints": [],
+        "predicted_complaints": [],
+        "expected_blockers": [],
+        "predicted_blockers": [],
+        "evidence": [],
+        "state": "needs_inspection",
+        "reason": "ambiguous"
+      },
+      {
+        "id": "FC-EN-18",
+        "text": "My card statement shows two charges for the same single purchase.",
+        "expected": "negative",
+        "predicted": "neutral",
+        "expected_complaints": [
+          "price_billing"
+        ],
+        "predicted_complaints": [],
+        "expected_blockers": [],
+        "predicted_blockers": [],
+        "evidence": [],
+        "state": "analyzed",
+        "reason": null
+      },
+      {
+        "id": "FC-EN-20",
+        "text": "I haven't tried the steamer yet.",
+        "expected": "neutral",
+        "predicted": "abstain",
+        "expected_complaints": [],
+        "predicted_complaints": [],
+        "expected_blockers": [],
+        "predicted_blockers": [],
+        "evidence": [],
+        "state": "needs_inspection",
+        "reason": "ambiguous"
+      },
+      {
+        "id": "FC-EN-25",
+        "text": "The chat agent patiently answered every sizing question I sent. I appreciated her help.",
+        "expected": "positive",
+        "predicted": "abstain",
+        "expected_complaints": [],
+        "predicted_complaints": [],
+        "expected_blockers": [],
+        "predicted_blockers": [],
+        "evidence": [],
+        "state": "needs_inspection",
+        "reason": "ambiguous"
+      },
+      {
+        "id": "FC-EN-26",
+        "text": "The help desk sent the same canned reply three times without addressing my question.",
+        "expected": "negative",
+        "predicted": "abstain",
+        "expected_complaints": [
+          "support"
+        ],
+        "predicted_complaints": [],
+        "expected_blockers": [],
+        "predicted_blockers": [],
+        "evidence": [],
+        "state": "needs_inspection",
+        "reason": "ambiguous"
+      },
+      {
+        "id": "FC-EN-27",
+        "text": "I was delighted with the simple guest checkout. The store's daily promotional emails are irritating.",
+        "expected": "mixed",
+        "predicted": "positive",
+        "expected_complaints": [
+          "other"
+        ],
+        "predicted_complaints": [],
+        "expected_blockers": [],
+        "predicted_blockers": [],
+        "evidence": [
+          {
+            "category": "checkout",
+            "polarity": "positive",
+            "quote": "I was delighted with the simple guest checkout",
+            "blocked": false,
+            "start": 0,
+            "end": 46
+          }
+        ],
+        "state": "analyzed",
+        "reason": null
+      },
+      {
+        "id": "FC-EN-29",
+        "text": "The shop's illustrated care guides are genuinely useful. I keep coming back to them.",
+        "expected": "positive",
+        "predicted": "neutral",
+        "expected_complaints": [],
+        "predicted_complaints": [],
+        "expected_blockers": [],
+        "predicted_blockers": [],
+        "evidence": [],
+        "state": "analyzed",
+        "reason": null
+      },
+      {
+        "id": "FC-EN-30",
+        "text": "The shop keeps sending promotional emails after I unsubscribed three times. The messages are a nuisance.",
+        "expected": "negative",
+        "predicted": "negative",
+        "expected_complaints": [
+          "other"
+        ],
+        "predicted_complaints": [
+          "other",
+          "support"
+        ],
+        "expected_blockers": [],
+        "predicted_blockers": [],
+        "evidence": [
+          {
+            "category": "other",
+            "polarity": "negative",
+            "quote": "The shop keeps sending promotional emails after I unsubscribed three times",
+            "blocked": false,
+            "start": 0,
+            "end": 74
+          },
+          {
+            "category": "support",
+            "polarity": "negative",
+            "quote": "The messages are a nuisance",
+            "blocked": false,
+            "start": 76,
+            "end": 103
+          }
+        ],
+        "state": "analyzed",
+        "reason": null
+      },
+      {
+        "id": "FC-EN-33",
+        "text": "The lamp didn't wobble at all on my narrow shelf. I love how stable it feels.",
+        "expected": "positive",
+        "predicted": "mixed",
+        "expected_complaints": [],
+        "predicted_complaints": [
+          "product"
+        ],
+        "expected_blockers": [],
+        "predicted_blockers": [],
+        "evidence": [
+          {
+            "category": "product",
+            "polarity": "negative",
+            "quote": "The lamp didn't wobble at all on my narrow shelf",
+            "blocked": false,
+            "start": 0,
+            "end": 48
+          },
+          {
+            "category": "product",
+            "polarity": "positive",
+            "quote": "The lamp didn't wobble at all on my narrow shelf. I love how stable it feels",
+            "blocked": false,
+            "start": 0,
+            "end": 76
+          }
+        ],
+        "state": "analyzed",
+        "reason": null
+      },
+      {
+        "id": "FC-EN-34",
+        "text": "The courier missed my reserved slot by two days. The scarf feels unpleasantly scratchy against my skin.",
+        "expected": "negative",
+        "predicted": "negative",
+        "expected_complaints": [
+          "delivery",
+          "product"
+        ],
+        "predicted_complaints": [
+          "product"
+        ],
+        "expected_blockers": [],
+        "predicted_blockers": [],
+        "evidence": [
+          {
+            "category": "product",
+            "polarity": "negative",
+            "quote": "The scarf feels unpleasantly scratchy against my skin",
+            "blocked": false,
+            "start": 49,
+            "end": 102
+          }
+        ],
+        "state": "analyzed",
+        "reason": null
+      },
+      {
+        "id": "FC-EN-35",
+        "text": "My exchange was handled quickly and I appreciated that. My card was charged twice for the replacement. The chat agent dismissed my question about it.",
+        "expected": "mixed",
+        "predicted": "mixed",
+        "expected_complaints": [
+          "price_billing",
+          "support"
+        ],
+        "predicted_complaints": [
+          "price_billing"
+        ],
+        "expected_blockers": [],
+        "predicted_blockers": [],
+        "evidence": [
+          {
+            "category": "returns_refunds",
+            "polarity": "positive",
+            "quote": "My exchange was handled quickly",
+            "blocked": false,
+            "start": 0,
+            "end": 31
+          },
+          {
+            "category": "price_billing",
+            "polarity": "negative",
+            "quote": "My card was charged twice for the replacement",
+            "blocked": false,
+            "start": 56,
+            "end": 101
+          }
+        ],
+        "state": "analyzed",
+        "reason": null
+      },
+      {
+        "id": "FC-EN-38",
+        "text": "The carton split when I lifted it. My receipt also lists the same handling fee twice for this one order.",
+        "expected": "negative",
+        "predicted": "negative",
+        "expected_complaints": [
+          "packaging",
+          "price_billing"
+        ],
+        "predicted_complaints": [
+          "price_billing"
+        ],
+        "expected_blockers": [],
+        "predicted_blockers": [],
+        "evidence": [
+          {
+            "category": "price_billing",
+            "polarity": "negative",
+            "quote": "My receipt also lists the same handling fee twice for this one order",
+            "blocked": false,
+            "start": 35,
+            "end": 103
+          }
+        ],
+        "state": "analyzed",
+        "reason": null
+      },
+      {
+        "id": "FC-EN-39",
+        "text": "I appreciate the shop's illustrated gardening guides. The watering can leaks from the seam in its base.",
+        "expected": "mixed",
+        "predicted": "negative",
+        "expected_complaints": [
+          "product"
+        ],
+        "predicted_complaints": [
+          "product"
+        ],
+        "expected_blockers": [],
+        "predicted_blockers": [],
+        "evidence": [
+          {
+            "category": "product",
+            "polarity": "negative",
+            "quote": "The watering can leaks from the seam in its base",
+            "blocked": false,
+            "start": 54,
+            "end": 102
+          }
+        ],
+        "state": "analyzed",
+        "reason": null
+      }
+    ]
+  },
+  "es": {
+    "size": 16,
+    "analyzed": 13,
+    "coverage": 0.8125,
+    "needs_inspection": 3,
+    "states": {
+      "analyzed": 13,
+      "needs_inspection": 3
+    },
+    "run_status": "completed",
+    "run_reason": null,
+    "attempts": 16,
+    "tokens": 0,
+    "sentiment_macro_f1": 0.6173,
+    "sentiments": {
+      "positive": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 1,
+        "support": 4,
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1": 0.8571
+      },
+      "negative": {
+        "tp": 3,
+        "fp": 4,
+        "fn": 1,
+        "support": 4,
+        "precision": 0.4286,
+        "recall": 0.75,
+        "f1": 0.5455
+      },
+      "mixed": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 3,
+        "support": 4,
+        "precision": 1.0,
+        "recall": 0.25,
+        "f1": 0.4
+      },
+      "neutral": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 2,
+        "support": 4,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667
+      }
+    },
+    "complaint_micro": {
+      "tp": 6,
+      "fp": 2,
+      "fn": 4,
+      "support": 10,
+      "precision": 0.75,
+      "recall": 0.6,
+      "f1": 0.6667
+    },
+    "categories": {
+      "delivery": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "packaging": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 2,
+        "support": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "product": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "support": 2,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667
+      },
+      "checkout": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "price_billing": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "returns_refunds": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "support": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "other": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "support": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "blocker_micro": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "support": 2,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "errors": [
+      {
+        "id": "FC-ES-02",
+        "text": "El envoltorio de papel se rasgó al levantarlo. La taza pierde agua por el asa.",
+        "expected": "negative",
+        "predicted": "negative",
+        "expected_complaints": [
+          "packaging",
+          "product"
+        ],
+        "predicted_complaints": [
+          "product"
+        ],
+        "expected_blockers": [],
+        "predicted_blockers": [],
+        "evidence": [
+          {
+            "category": "product",
+            "polarity": "negative",
+            "quote": "La taza pierde agua por el asa",
+            "blocked": false,
+            "start": 47,
+            "end": 77
+          }
+        ],
+        "state": "analyzed",
+        "reason": null
+      },
+      {
+        "id": "FC-ES-03",
+        "text": "Me gustó que el pedido llegara antes de tiempo. En mi tarjeta aparece dos veces el cargo por la misma compra.",
+        "expected": "mixed",
+        "predicted": "negative",
+        "expected_complaints": [
+          "price_billing"
+        ],
+        "predicted_complaints": [
+          "price_billing"
+        ],
+        "expected_blockers": [],
+        "predicted_blockers": [],
+        "evidence": [
+          {
+            "category": "price_billing",
+            "polarity": "negative",
+            "quote": "En mi tarjeta aparece dos veces el cargo por la misma compra",
+            "blocked": false,
+            "start": 48,
+            "end": 108
+          }
+        ],
+        "state": "analyzed",
+        "reason": null
+      },
+      {
+        "id": "FC-ES-07",
+        "text": "Me encantó el acolchado de la caja. La cremallera de la mochila se atascó el primer día.",
+        "expected": "mixed",
+        "predicted": "mixed",
+        "expected_complaints": [
+          "product"
+        ],
+        "predicted_complaints": [
+          "packaging"
+        ],
+        "expected_blockers": [],
+        "predicted_blockers": [],
+        "evidence": [
+          {
+            "category": "packaging",
+            "polarity": "positive",
+            "quote": "Me encantó el acolchado de la caja",
+            "blocked": false,
+            "start": 0,
+            "end": 34
+          },
+          {
+            "category": "packaging",
+            "polarity": "negative",
+            "quote": "Me encantó el acolchado de la caja. La cremallera de la mochila se atascó el primer día",
+            "blocked": false,
+            "start": 0,
+            "end": 87
+          }
+        ],
+        "state": "analyzed",
+        "reason": null
+      },
+      {
+        "id": "FC-ES-08",
+        "text": "La hoja de devolución está dentro de la caja.",
+        "expected": "neutral",
+        "predicted": "abstain",
+        "expected_complaints": [],
+        "predicted_complaints": [],
+        "expected_blockers": [],
+        "predicted_blockers": [],
+        "evidence": [],
+        "state": "needs_inspection",
+        "reason": "ambiguous"
+      },
+      {
+        "id": "FC-ES-09",
+        "text": "Agradezco que el precio incluyera los impuestos desde el principio.",
+        "expected": "positive",
+        "predicted": "abstain",
+        "expected_complaints": [],
+        "predicted_complaints": [],
+        "expected_blockers": [],
+        "predicted_blockers": [],
+        "evidence": [],
+        "state": "needs_inspection",
+        "reason": "ambiguous"
+      },
+      {
+        "id": "FC-ES-11",
+        "text": "El descuento de temporada me pareció generoso. La persona que atendió mi consulta fue grosera.",
+        "expected": "mixed",
+        "predicted": "negative",
+        "expected_complaints": [
+          "support"
+        ],
+        "predicted_complaints": [
+          "support"
+        ],
+        "expected_blockers": [],
+        "predicted_blockers": [],
+        "evidence": [
+          {
+            "category": "support",
+            "polarity": "negative",
+            "quote": "La persona que atendió mi consulta fue grosera",
+            "blocked": false,
+            "start": 47,
+            "end": 93
+          }
+        ],
+        "state": "analyzed",
+        "reason": null
+      },
+      {
+        "id": "FC-ES-14",
+        "text": "Los correos publicitarios de la tienda siguen llegando después de cancelar la suscripción. Resultan molestos.",
+        "expected": "negative",
+        "predicted": "abstain",
+        "expected_complaints": [
+          "other"
+        ],
+        "predicted_complaints": [],
+        "expected_blockers": [],
+        "predicted_blockers": [],
+        "evidence": [],
+        "state": "needs_inspection",
+        "reason": "ambiguous"
+      },
+      {
+        "id": "FC-ES-15",
+        "text": "Pagar sin crear una cuenta fue muy cómodo. El paquete llegó cuatro días tarde. El sobre era tan endeble que se abrió por un lado.",
+        "expected": "mixed",
+        "predicted": "negative",
+        "expected_complaints": [
+          "delivery",
+          "packaging"
+        ],
+        "predicted_complaints": [
+          "delivery"
+        ],
+        "expected_blockers": [],
+        "predicted_blockers": [],
+        "evidence": [
+          {
+            "category": "delivery",
+            "polarity": "negative",
+            "quote": "El paquete llegó cuatro días tarde",
+            "blocked": false,
+            "start": 43,
+            "end": 77
+          },
+          {
+            "category": "delivery",
+            "polarity": "negative",
+            "quote": "El paquete llegó cuatro días tarde. El sobre era tan endeble que se abrió por un lado",
+            "blocked": false,
+            "start": 43,
+            "end": 128
+          }
+        ],
+        "state": "analyzed",
+        "reason": null
+      },
+      {
+        "id": "FC-ES-16",
+        "text": "Todavía no he estrenado las toallas.",
+        "expected": "neutral",
+        "predicted": "negative",
+        "expected_complaints": [],
+        "predicted_complaints": [
+          "other"
+        ],
+        "expected_blockers": [],
+        "predicted_blockers": [],
+        "evidence": [
+          {
+            "category": "other",
+            "polarity": "negative",
+            "quote": "Todavía no he estrenado las toallas",
+            "blocked": false,
+            "start": 0,
+            "end": 35
+          }
+        ],
+        "state": "analyzed",
+        "reason": null
+      }
+    ]
+  },
+  "challenge": {
+    "size": 6,
+    "states": {
+      "needs_inspection": 4,
+      "analyzed": 2
+    },
+    "errors": [
+      {
+        "id": "C4",
+        "text": "Well, that was something.",
+        "expected": "abstain",
+        "predicted": "positive",
+        "expected_complaints": [],
+        "predicted_complaints": [],
+        "expected_blockers": [],
+        "predicted_blockers": [],
+        "evidence": [
+          {
+            "category": "other",
+            "polarity": "positive",
+            "quote": "Well",
+            "blocked": false,
+            "start": 0,
+            "end": 4
+          }
+        ],
+        "state": "analyzed",
+        "reason": null
+      },
+      {
+        "id": "C5",
+        "text": "Sure. Perfect. Whatever.",
+        "expected": "abstain",
+        "predicted": "positive",
+        "expected_complaints": [],
+        "predicted_complaints": [],
+        "expected_blockers": [],
+        "predicted_blockers": [],
+        "evidence": [
+          {
+            "category": "other",
+            "polarity": "positive",
+            "quote": "Perfect",
+            "blocked": false,
+            "start": 6,
+            "end": 13
+          }
+        ],
+        "state": "analyzed",
+        "reason": null
+      }
+    ]
+  }
+}
